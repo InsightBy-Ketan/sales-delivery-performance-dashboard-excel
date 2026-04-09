@@ -35,3 +35,7 @@ This project analyzes sales performance and delivery efficiency using an interac
 ## 📷 Dashboard Preview
 <img width="1443" height="619" alt="Sales and Delivery Performance Dashboard" src="https://github.com/user-attachments/assets/641be358-a36d-4ee9-bfd8-6a6bf061a944" />
 
+
+
+![SalesandDeliveryPerformanceDashboard-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2eb15e21-29d8-4f9e-b8d0-de5f11ded908)
+
